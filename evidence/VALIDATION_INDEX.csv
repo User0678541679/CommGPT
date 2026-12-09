@@ -1,0 +1,13 @@
+CaseID,ExpectedDesignStatus,ActualDesignStatus,TestResult,MATLABEvidenceDirectory,SimulationPlotsDirectory
+T1,PASS,PASS,PASS,evidence/validated_runs/T1/,evidence/validated_runs/T1/simulation_outputs/
+T2,PASS,PASS,PASS,evidence/validated_runs/T2/,evidence/validated_runs/T2/simulation_outputs/
+T3,PASS,PASS,PASS,evidence/validated_runs/T3/,evidence/validated_runs/T3/simulation_outputs/
+T4,PASS,PASS,PASS,evidence/validated_runs/T4/,evidence/validated_runs/T4/simulation_outputs/
+T5,PASS,PASS,PASS,evidence/validated_runs/T5/,evidence/validated_runs/T5/simulation_outputs/
+T6,PASS,PASS,PASS,evidence/validated_runs/T6/,evidence/validated_runs/T6/simulation_outputs/
+T7,FAIL,FAIL,PASS,evidence/validated_runs/T7/,N/A
+T8,FAIL,FAIL,PASS,evidence/validated_runs/T8/,N/A
+T9,NEEDS_INFORMATION,NEEDS_INFORMATION,PASS,evidence/validated_runs/T9/,N/A
+T10,PASS,PASS,PASS,evidence/validated_runs/T10/,evidence/validated_runs/T10/simulation_outputs/
+T11,PASS,PASS,PASS,evidence/validated_runs/T11/,evidence/validated_runs/T11/simulation_outputs/
+T12,PASS,PASS,PASS,evidence/validated_runs/T12/,evidence/validated_runs/T12/simulation_outputs/

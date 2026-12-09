@@ -1,0 +1,13 @@
+CaseID,Expected,Actual,Pass,Agents,Evidence
+T1,PASS,PASS,1,Design -> Simulation -> Verification,E:\SchoolDocs\Fall_2026\EEL_3514\Homework\CommGPT_TrackA_Final_Submission_TEST_READY\CommGPT_TrackA_Final_Submission\runs\T1\attempt_004
+T2,PASS,PASS,1,Design -> Simulation -> Verification,E:\SchoolDocs\Fall_2026\EEL_3514\Homework\CommGPT_TrackA_Final_Submission_TEST_READY\CommGPT_TrackA_Final_Submission\runs\T2\attempt_004
+T3,PASS,PASS,1,Design -> Simulation -> Verification,E:\SchoolDocs\Fall_2026\EEL_3514\Homework\CommGPT_TrackA_Final_Submission_TEST_READY\CommGPT_TrackA_Final_Submission\runs\T3\attempt_004
+T4,PASS,PASS,1,Design -> Simulation -> Verification,E:\SchoolDocs\Fall_2026\EEL_3514\Homework\CommGPT_TrackA_Final_Submission_TEST_READY\CommGPT_TrackA_Final_Submission\runs\T4\attempt_004
+T5,PASS,PASS,1,Design -> Simulation -> Verification,E:\SchoolDocs\Fall_2026\EEL_3514\Homework\CommGPT_TrackA_Final_Submission_TEST_READY\CommGPT_TrackA_Final_Submission\runs\T5\attempt_004
+T6,PASS,PASS,1,Design -> Simulation -> Verification,E:\SchoolDocs\Fall_2026\EEL_3514\Homework\CommGPT_TrackA_Final_Submission_TEST_READY\CommGPT_TrackA_Final_Submission\runs\T6\attempt_004
+T7,FAIL,FAIL,1,Design -> Simulation -> Verification,E:\SchoolDocs\Fall_2026\EEL_3514\Homework\CommGPT_TrackA_Final_Submission_TEST_READY\CommGPT_TrackA_Final_Submission\runs\T7\attempt_003
+T8,FAIL,FAIL,1,Design -> Simulation -> Verification,Altered design theoretical bandwidth caught independently
+T9,NEEDS_INFORMATION,NEEDS_INFORMATION,1,Design -> Simulation -> Verification,E:\SchoolDocs\Fall_2026\EEL_3514\Homework\CommGPT_TrackA_Final_Submission_TEST_READY\CommGPT_TrackA_Final_Submission\runs\T9\attempt_003
+T10,PASS,PASS,1,Design -> Simulation -> Verification,E:\SchoolDocs\Fall_2026\EEL_3514\Homework\CommGPT_TrackA_Final_Submission_TEST_READY\CommGPT_TrackA_Final_Submission\runs\T10\attempt_004
+T11,PASS,PASS,1,Design -> Simulation -> Verification,E:\SchoolDocs\Fall_2026\EEL_3514\Homework\CommGPT_TrackA_Final_Submission_TEST_READY\CommGPT_TrackA_Final_Submission\runs\T11\attempt_006
+T12,PASS,PASS,1,Design -> Simulation -> Verification,E:\SchoolDocs\Fall_2026\EEL_3514\Homework\CommGPT_TrackA_Final_Submission_TEST_READY\CommGPT_TrackA_Final_Submission\runs\T12\attempt_004
